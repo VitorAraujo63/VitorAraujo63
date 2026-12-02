@@ -8,35 +8,14 @@
   <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/hero.svg" width="100%" alt="Vitor Araujo, Desenvolvedor Full-stack. Back-end sólido, deploy sem drama, seguro desde o início. Status: disponível para projetos e vagas. Hoje: Desenvolvedor Full-stack no DevMenthors. Base: Marília, SP, Brasil.">
 </a>
 
-<p>
-  <a href="mailto:vitinhoaraujo201380@gmail.com"><img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/botao-contato.svg" height="44" alt="Falar comigo por e-mail"></a>
-  <a href="https://me.vitoraraujo.cloud"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/botao-portfolio-escuro.svg">
-    <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/botao-portfolio-claro.svg" height="44" alt="Ver portfólio">
-  </picture></a>
-  <a href="https://www.linkedin.com/in/vitor-araujo-5a4910227"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/botao-linkedin-escuro.svg">
-    <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/botao-linkedin-claro.svg" height="44" alt="LinkedIn">
-  </picture></a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/sobre-escuro.svg">
-  <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/sobre-claro.svg" width="100%" alt="Sobre mim: retrato de Vitor Araujo com a assinatura desenhada por cima. 6 projetos publicados e 22 tecnologias na stack. Marília, SP, Brasil.">
+  <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/sobre-claro.svg" width="100%" alt="Sobre mim: retrato de Vitor Araujo com a assinatura desenhada por cima. 6 projetos publicados e 22 tecnologias na stack. Marília, SP, Brasil. Desenvolvedor Full-stack e Mentor do DevMenthors. PHP/Laravel, Docker, Nginx, CI/CD e infraestrutura em nuvem, com foco em segurança da informação. Comecei em 2024 como Jovem Aprendiz na Tray e, em 2025, fui efetivado como Analista de Suporte, tornando-me referência técnica do time. Em paralelo à graduação em Ciência da Computação na Universidade de Marília, voltei ao DevMenthors como mentor e hoje também sou Desenvolvedor Full-stack da plataforma, atuando com arquitetura, deploys automatizados, infraestrutura em nuvem e segurança dos dados. Participei do programa Security Champions da Tray (OWASP Top 10, CVE/CWE, SAST/DAST).">
 </picture>
-
-**Desenvolvedor Full-stack e Mentor do DevMenthors.** PHP/Laravel, Docker, Nginx, CI/CD e infraestrutura em nuvem, com foco em segurança da informação.
-
-Comecei em 2024 como Jovem Aprendiz na Tray e, em 2025, fui efetivado como Analista de Suporte, tornando-me referência técnica do time. Em paralelo à graduação em Ciência da Computação na Universidade de Marília, voltei ao DevMenthors como mentor e hoje também sou Desenvolvedor Full-stack da plataforma, atuando com arquitetura, deploys automatizados, infraestrutura em nuvem e segurança dos dados. Participei do programa Security Champions da Tray (OWASP Top 10, CVE/CWE, SAST/DAST).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/divisor-escuro.svg">
   <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/divisor-claro.svg" width="100%" alt="">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/experiencia-escuro.svg">
-  <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/experiencia-claro.svg" width="100%" alt="Experiência profissional. 2025 a hoje: Desenvolvedor Full-stack, DevMenthors. 2025 a hoje: Mentor de Tecnologia, DevMenthors. 2025 a hoje: Analista de Suporte I, Tray. 2024 a 2025: Jovem Aprendiz, Suporte ao cliente, Tray. 2022 a 2023: Aluno, DevMenthors e UNIVEM.">
 </picture>
 
 <picture>
@@ -76,12 +55,16 @@ Comecei em 2024 como Jovem Aprendiz na Tray e, em 2025, fui efetivado como Anali
   <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/output/snake-claro.svg" width="100%" alt="Contribuições do último ano percorridas por uma cobrinha">
 </picture>
 
-<a href="mailto:vitinhoaraujo201380@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-escuro.svg">
-    <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-claro.svg" width="100%" alt="Vamos conversar. Tem um projeto ou uma vaga em mente? Escreva para vitinhoaraujo201380@gmail.com. Também no LinkedIn, no GitHub e em me.vitoraraujo.cloud.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/divisor-escuro.svg">
+  <img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/divisor-claro.svg" width="100%" alt="">
+</picture>
+
+<p>
+  <a href="mailto:vitinhoaraujo201380@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-email-escuro.svg"><img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-email-claro.svg" height="76" alt="E-mail: vitinhoaraujo201380@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/vitor-araujo-5a4910227"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-linkedin-escuro.svg"><img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-linkedin-claro.svg" height="76" alt="LinkedIn: vitor-araujo"></picture></a>
+  <a href="https://me.vitoraraujo.cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-portfolio-escuro.svg"><img src="https://raw.githubusercontent.com/VitorAraujo63/VitorAraujo63/main/assets/contato-portfolio-claro.svg" height="76" alt="Portfólio: me.vitoraraujo.cloud"></picture></a>
+</p>
 
 **E-mail:** [vitinhoaraujo201380@gmail.com](mailto:vitinhoaraujo201380@gmail.com) · **LinkedIn:** [vitor-araujo](https://www.linkedin.com/in/vitor-araujo-5a4910227) · **Portfólio:** [me.vitoraraujo.cloud](https://me.vitoraraujo.cloud)
 
